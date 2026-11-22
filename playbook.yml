@@ -24,8 +24,8 @@
     - name: Enable RPM Fusion Free & Nonfree reposotories
       ansible.builtin.dnf:
         name:
-          - "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-{{ ansible_distribution_major_version }}.noarch.rpm"
-          - "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-{{ ansible_distribution_major_version }}.noarch.rpm"
+          - "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-{{ ansible_facts['distribution_major_version'] }}.noarch.rpm"
+          - "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-{{ ansible_facts['distribution_major_version'] }}.noarch.rpm"
         state: present
         disable_gpg_check: true
 
@@ -65,7 +65,7 @@
         state: present
 
     - name: Detect graphics controllers
-      ansible.builtin.command: lspci -d ::0300 -d ::0302 -d ::0380
+      ansible.builtin.command: lspci -d ::03xx
       register: gpu_info
       changed_when: false
 
@@ -94,4 +94,3 @@
       become: true
       ansible.builtin.reboot:
       when: reboot_check.rc == 1
-
