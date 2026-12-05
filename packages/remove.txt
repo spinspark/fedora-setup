@@ -1,0 +1,63 @@
+# Fedora extras
+fedora-bookmarks
+mediawriter
+
+# System and VM tools
+abrt*
+ModemManager
+ppp
+qemu-guest-agent
+virtualbox-guest-additions
+
+# Unused input methods
+ibus-hangul
+ibus-libpinyin
+ibus-m17n
+ibus-typing-booster
+
+# Media apps
+cheese
+decibals
+dragon
+elisa-player
+kamoso
+rythmbox
+showtime
+snapshot
+totem
+
+# GNOME apps
+gnome-boxes
+gnome-calendar
+gnome-characters
+gnome-classic-session
+gnome-clocks
+gnome-connections
+gnome-contacts
+gnome-initial-setup
+gnome-maps
+gnome-shell-extension-background-logo
+gnome-tour
+gnome-user-docs
+gnome-weather
+yelp
+
+# KDE apps
+akregator
+kaddressbook
+kcharselect
+kfind
+khelpcenter
+kmahjongg
+kmail
+kmines
+kolourpaint
+konversation
+kontact
+korganizer
+kpat
+krdc
+krfb
+neochat
+plasma-welcome
+
