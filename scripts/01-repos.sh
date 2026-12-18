@@ -2,11 +2,7 @@
 set -euo pipefail
 
 # Set DNF mx parallel downloads to 10
-if grep -q "^max_parallel_downloads=" /etc/dnf/dnf.conf; then
-  sudo sed -i 's/^max_parallel_downloads=.*/max_parallel_downloads=10/' /etc/dnf/dnf.conf
-else
-  echo "max_parallel_downloads=10" | sudo tee -a /etc/dnf/dnf.conf > /dev/null
-fi
+sudo dnf config-manager setopt max_parallel_downloads=10
 
 # Enable RPM Fusion repositories
 MAJOR_VER=$(rpm -E %fedora)
